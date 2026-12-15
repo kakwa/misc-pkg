@@ -137,11 +137,7 @@ jobs:
           BASE="https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}"
           URLS=""
           while read -r target dist arch; do
-            if [ "$target" = "deb" ]; then
-              URLS="$URLS $BASE/deb.$dist.$arch/raw/"
-            else
-              URLS="$URLS $BASE/rpm.$dist.$arch/"
-            fi
+            URLS="$URLS $BASE/$target.$dist.$arch/"
           done < <(echo "$MATRIX" | jq -r '.[] | [.target, .dist, .arch] | @tsv')
           URLS=$(echo "$URLS" | tr ' ' '\n' | sort -u | tr '\n' ' ')
           echo "Fetching existing packages from:$URLS"
