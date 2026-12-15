@@ -130,20 +130,6 @@ jobs:
     if: github.ref == 'refs/heads/main' && needs.check_repo.outputs.is_main_repo == 'false' && vars.REPO_WORKFLOW_DISABLED != 'true'
     runs-on: ubuntu-latest
     steps:
-      - name: Download Existing Published Packages
-        env:
-          MATRIX: ${{ needs.generate-matrix.outputs.matrix }}
-        run: |
-          BASE="https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}"
-          URLS=""
-          while read -r target dist arch; do
-            URLS="$URLS $BASE/$target.$dist.$arch/"
-          done < <(echo "$MATRIX" | jq -r '.[] | [.target, .dist, .arch] | @tsv')
-          URLS=$(echo "$URLS" | tr ' ' '\n' | sort -u | tr '\n' ' ')
-          echo "Fetching existing packages from:$URLS"
-          wget --recursive --no-parent --no-host-directories --cut-dirs=2 \
-               --reject 'index.html*' --tries 3 --timeout 30 $URLS || \
-               echo "Warning: could not fetch existing packages (site may not be published yet)"
       - name: Download All Artifacts
         uses: actions/download-artifact@v8
         with:
