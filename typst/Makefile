@@ -2,7 +2,7 @@
 NAME = typst
 
 # Version
-VERSION = 0.14.0.101
+VERSION = 0.15.1
 
 # Revision number 
 RELEASE = 1
@@ -37,7 +37,7 @@ MOCK_BUILD_ADDITIONAL_ARGS=--enable-network
 # Rule #
 ########
 
-UPSTREAM_COMMIT=630fbbec415c5d0dd854b62d6039b11dd10c4961
+UPSTREAM_COMMIT=9dfd3a08500b7896045f907433cf7b4b02434fad
 URL_SRC=$(URL)/archive/$(UPSTREAM_COMMIT).tar.gz
 
 # Including common rules and targets 
