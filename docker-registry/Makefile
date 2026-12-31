@@ -2,7 +2,7 @@
 NAME = docker-registry
 
 # Version (matches upstream distribution tag v$(VERSION))
-VERSION = 3.1.0
+VERSION = 3.1.5
 
 # Revision number
 RELEASE = 1

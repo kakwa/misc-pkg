@@ -2,7 +2,7 @@
 NAME = platformio-core
 
 # Version
-VERSION = 6.1.18
+VERSION = 6.2.0
 
 # Revision number 
 RELEASE = 1

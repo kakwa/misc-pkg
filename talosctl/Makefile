@@ -2,7 +2,7 @@
 NAME = talosctl
 
 # Version
-VERSION = 1.12.2
+VERSION = 1.15.0
 
 # Revision number
 RELEASE = 1

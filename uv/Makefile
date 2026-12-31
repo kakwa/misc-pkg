@@ -2,7 +2,7 @@
 NAME = uv
 
 # Version
-VERSION = 0.11.19
+VERSION = 0.14.0
 
 # Revision number
 RELEASE = 1
