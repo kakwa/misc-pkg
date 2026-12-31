@@ -3,7 +3,7 @@
 
 DEST = $$(pwd)/debian/@NAME@
 
-UI_DIR = tools/ui
+UI_DIR = ui/apps/chat
 
 # For chroot builds without $HOME
 ifeq ($(HOME),/nonexistent)

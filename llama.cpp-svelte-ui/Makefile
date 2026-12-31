@@ -2,7 +2,7 @@
 NAME = llama.cpp-svelte-ui
 
 # Version
-VERSION = 1.0.0
+VERSION = 1.3.0
 
 # Revision number
 RELEASE = 1
